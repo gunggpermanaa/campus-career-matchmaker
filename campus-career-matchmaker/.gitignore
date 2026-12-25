@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Streamlit secrets (jangan pernah commit API key)
+.streamlit/secrets.toml
+
+# Model & cache lokal
+.cache/
+*.safetensors
+*.pt
+*.bin
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
